@@ -1,0 +1,11 @@
+/android/
+/build/
+/ios/
+/linux/
+/macos/
+/web/
+/windows/
+example/build/
+.idea/
+.metadata
+*.iml
