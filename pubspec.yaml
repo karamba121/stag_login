@@ -1,5 +1,6 @@
 name: stag_login
 description: Reusable animated login and registration screen with matching STAG themes.
+repository: https://github.com/karamba121/stag_login
 version: 0.1.0
 environment:
   sdk: '>=3.13.0 <4.0.0'
